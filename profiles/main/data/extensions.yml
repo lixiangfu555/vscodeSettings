@@ -1,0 +1,168 @@
+builtin:
+  disabled:
+    - anysphere.cursor-agent-exec
+    - anysphere.cursor-always-local
+    - anysphere.cursor-checkout
+    - anysphere.cursor-resolver
+    - anysphere.cursor-retrieval
+    - anysphere.cursor-socket
+    - undefined.cursor-themes
+disabled: []
+enabled:
+  - id: adrianwilczynski.toggle-hidden
+    uuid: 750e3144-fb21-4637-96a8-40fcc8402dad
+  - id: AlbertoVelaz.time-for-humans
+    uuid: d0cb0d4b-b904-4b1a-b693-12a2eba4122d
+  - id: alefragnani.project-manager
+    uuid: 1b747f06-3789-4ebd-ac99-f1fe430c3347
+  - id: antfu.browse-lite
+    uuid: 61ce9ab3-f230-47ea-8cdc-2b5eb25f3ae2
+  - id: antfu.vite
+    uuid: b22eea9f-5a30-43a2-8a59-3d3707869cf8
+  - id: anysphere.cursorpyright
+    uuid: d7f9f831-2239-4783-9d06-18d27f285818
+  - id: anysphere.remote-ssh
+    uuid: 73a45d83-83c7-4b22-bebf-c9130b0ab3f3
+  - id: bibhasdn.unique-lines
+    uuid: a225bb1b-d82f-4036-953e-293523b9eb71
+  - id: bierner.markdown-mermaid
+    uuid: f8d0ffc4-66bb-4a9c-8149-ef8f043691a1
+  - id: dbcode.dbcode
+    uuid: a172cbe5-f099-458f-b024-382d48f54aa0
+    version: 1.29.3
+  - id: Digimezzo.jetbrains-rider-new-ui-theme
+    uuid: 2a7db7b7-f924-4f73-9042-145e380555f9
+  - id: DominicVonk.parameter-hints
+    uuid: 7fd5f373-10e9-45ae-8a88-a7dd234dd5a3
+  - id: donjayamanne.githistory
+    uuid: 5960f38e-0bbe-4644-8f9c-9c8824e82511
+  - id: eamodio.gitlens
+    uuid: 4de763bd-505d-4978-9575-2b7696ecf94e
+  - id: eplak.vscode-uppercasesql
+    uuid: e76cdcd5-26d8-4db9-8287-377125911451
+  - id: Equinusocio.vsc-material-theme
+    uuid: 45bfc9eb-5e03-487f-bffe-315fa6881d6a
+  - id: equinusocio.vsc-material-theme-icons
+    uuid: e5499680-9246-4a50-9124-297f9d563ea3
+  - id: eriklynd.json-tools
+    uuid: 236ff452-49f5-47a4-8928-ab18f5b9c7bf
+  - id: esbenp.prettier-vscode
+    uuid: 96fa4707-6983-4489-b7c5-d5ffdfdcce90
+  - id: Felix.python-highlight-sql-string
+    uuid: null
+  - id: formulahendry.code-runner
+    uuid: a6a0c5b2-d078-4bf5-a9ee-4e37054414b3
+  - id: foxundermoon.shell-format
+    uuid: 5fb19573-2183-4cf2-b53d-0fb869dae7ae
+  - id: fwcd.kotlin
+    uuid: c86bc8a9-fd3b-44db-b28a-2d146cb78d3c
+  - id: GrapeCity.gc-excelviewer
+    uuid: 8bb12ae3-73f8-40cf-86b7-4bd5729c6238
+  - id: gurumukhi.selected-lines-count
+    uuid: c0e5759d-76c3-4a31-8444-244d74054e36
+  - id: hediet.vscode-drawio
+    uuid: ea6a6046-2132-421f-a984-664909fcf0b8
+  - id: IBM.output-colorizer
+    uuid: 113b22c8-8125-42ec-8c6b-80c3f5d5fa5f
+  - id: in4margaret.compareit
+    uuid: bf5d633c-03fa-4439-9e53-6b4d0c430fcf
+  - id: jakearl.search-editor-apply-changes
+    uuid: a85a8ec7-f543-4625-8da7-d21ac04487a0
+  - id: jebbs.markdown-extended
+    uuid: 41c03ed0-b7b8-4476-8d01-926a7e041e69
+  - id: jock.svg
+    uuid: 4ae6dc82-7981-4f10-bd81-2d72aec37f39
+  - id: johnpapa.vscode-peacock
+    uuid: 5a7017bf-c571-4d77-b902-6e56b16f539a
+  - id: KevinRose.vsc-python-indent
+    uuid: f3cbfb84-b1e1-40ff-b70f-877253461260
+  - id: lmcarreiro.vscode-smart-column-indenter
+    uuid: 5b22d2d2-db44-44e0-8013-f57a4f97d514
+  - id: magicstack.MagicPython
+    uuid: 1f5eb737-5496-44a3-a8a1-36a85eee4979
+  - id: mathiasfrohlich.Kotlin
+    uuid: d36bad53-910d-481a-a7ee-8992450665f6
+  - id: mechatroner.rainbow-csv
+    uuid: 3792588c-3d35-442d-91ea-fe6a755e8155
+  - id: MoBalic.jetbrains-new-dark
+    uuid: 0d06f74c-4e42-40bf-9700-77d0746f1c20
+  - id: mohsen1.prettify-json
+    uuid: 67e66172-30c7-4478-8f5d-6eac4ae755dc
+  - id: ms-python.black-formatter
+    uuid: 859e640c-c157-47da-8699-9080b81c8371
+  - id: ms-python.debugpy
+    uuid: 4bd5d2c9-9d65-401a-b0b2-7498d9f17615
+  - id: ms-python.isort
+    uuid: 4ad0ce32-ff3f-49f0-83b5-93e5dc00cfff
+  - id: ms-python.pylint
+    uuid: 8dc47276-5882-4c5f-903d-7eef7b9d1584
+  - id: ms-python.python
+    uuid: f1f59ae4-9318-4f3c-a9b5-81b2eaa5f8a5
+  - id: ms-vscode.sublime-keybindings
+    uuid: 529697b9-b343-4b1c-ba2f-f5ef692132d4
+  - id: mushan.vscode-paste-image
+    uuid: ffaf4ec8-f001-4f02-b671-705ecf079cde
+  - id: nicohlr.pycharm
+    uuid: 7b17e0ab-1f18-4d50-bb46-79c06eff826a
+  - id: nparamonov.cold-python-theme
+    uuid: 503e17e2-ee92-4c81-ad59-598fd9a7c9ec
+  - id: purocean.drawio-preview
+    uuid: 8e0a216f-6641-4e2b-9d53-e93f700a8c3b
+  - id: Qvist.jetbrains-new-ui-dark-theme
+    uuid: 4df6aa27-4f72-4bd7-b796-5f2d11835e6e
+  - id: RandomFractalsInc.vscode-data-preview
+    uuid: 3b15ab8e-f648-4bfc-bae7-e588ea755b51
+  - id: rbbit.typescript-hero
+    uuid: 38583aca-2ba1-417f-80fc-68ca8d717fb4
+  - id: redhat.java
+    uuid: 198a707e-28af-4e84-8610-6e2f628dd12d
+  - id: redhat.vscode-yaml
+    uuid: 2061917f-f76a-458a-8da9-f162de22b97e
+  - id: shd101wyy.markdown-preview-enhanced
+    uuid: 3b1db1fc-c7f7-4bd6-9fa4-b499dfa99a8a
+  - id: spywhere.guides
+    uuid: 38ad8277-d23f-4cfc-becf-c77e41c3f2ee
+  - id: streetsidesoftware.code-spell-checker
+    uuid: f6dbd813-b0a0-42c1-90ea-10dde9d925a7
+  - id: tomoki1207.pdf
+    uuid: 6db08635-0c6a-45ba-9a4b-8c3e192c63c2
+  - id: uctakeoff.vscode-counter
+    uuid: 7789bd61-a874-4bf0-a8b4-d9e8d920af63
+  - id: vincaslt.highlight-matching-tag
+    uuid: aae00486-7e92-42b3-91b0-2b419e4f3875
+  - id: vmware.vscode-boot-dev-pack
+    uuid: 26069f6b-56ea-4c29-8e28-371698a60020
+  - id: vmware.vscode-spring-boot
+    uuid: 0efda145-8595-4ff7-98ef-1e3abc5e5757
+  - id: vscjava.vscode-gradle
+    uuid: a226f06e-9b5e-493b-b92a-553d3572f969
+  - id: vscjava.vscode-java-debug
+    uuid: 61fcd0cf-64d7-4836-8d6b-d55f4fb83281
+  - id: vscjava.vscode-java-dependency
+    uuid: 7865e561-1c83-410e-9b99-aabada597a7e
+  - id: vscjava.vscode-java-pack
+    uuid: 96f11e1f-1a46-4592-b084-f025b2c2a81f
+  - id: vscjava.vscode-java-test
+    uuid: 67c06b0d-1891-42ca-b2a8-113e79bff069
+  - id: vscjava.vscode-maven
+    uuid: b0f06c6b-24fb-4d7b-bd79-bc5e2fa17312
+  - id: vscjava.vscode-spring-boot-dashboard
+    uuid: 27fc0e8e-1341-4f52-9219-4e0f81590937
+  - id: vscjava.vscode-spring-initializr
+    uuid: a205ad34-542b-4c67-a9ed-f645103ad9c0
+  - id: vscode-icons-team.vscode-icons
+    uuid: 9ccc1dd7-7ec4-4a46-bd4f-7d7b8b9d322a
+  - id: Vue.volar
+    uuid: a95ee795-1576-4ffa-acda-8d6e6a95c584
+  - id: wayou.vscode-todo-highlight
+    uuid: 97a08c5f-6667-4242-a5c5-045dfb6bd4b9
+  - id: xyz.local-history
+    uuid: 25adc849-5c3a-4dca-95b3-55a6461077ee
+  - id: yo-C-ta.insert-multiple-rows
+    uuid: 3b8de44f-7f03-47f2-8136-7961b57a5b46
+  - id: yzhang.markdown-all-in-one
+    uuid: 98790d67-10fa-497c-9113-f6c7489207b2
+  - id: zhuangtongfa.material-theme
+    uuid: 26a529c9-2654-4b95-a63f-02f6a52429e6
+  - id: zokugun.cron-tasks
+    uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb
